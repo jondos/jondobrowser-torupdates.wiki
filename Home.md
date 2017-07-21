@@ -36,7 +36,7 @@ Duplicate update_responses and rename it to gen_incrementals.
 Or make it point to update_responses.
 
 ## kaitian.gpg
-This file is contained in [jondobrowser-build](https://github.com/jondos/jondobrowser-build) project.  
+This file is contained in [jondobrowser-build](https://github.com/jondos/jondobrowser-build) project. (Except for master branch)  
 Just copy this file into the root directory of this repository.  
 
 # Usage  
