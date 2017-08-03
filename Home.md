@@ -45,5 +45,5 @@ When a new version of JonDoBrowser is available, follow these steps to push them
 2. Clone **jondobrowser-torupdates** to `/var/www/`.  
 3. Rename directory. `mv jondobrowser-torupdates torupdates`.  
 4. Copy the directory that contains new version of JonDoBrowser packages (`/path/to/jondobrowser-build/alpha/unsigned/7.5a1/`) and paste it in `htdocs/jondobrowser/`.  
-5. Run `./update_responses`.  
-6. Run `./gen_incrementals`.
+5. Run `./gen_incrementals`.  
+6. Run `./update_responses`.  
