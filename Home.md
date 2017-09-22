@@ -48,7 +48,7 @@ When a new version of JonDoBrowser is available, follow these steps to push them
 5. Run `./gen_incrementals`.  
 6. Run `./codesign-jondo` with optional parameter `--codesign-mac` for codesigning .dmg files.  
 [codesign-jondo project](https://github.com/jondos/jondobrowser-misc/tree/master/codesign-jondo)  
-7. Run `./sign_mar` with primary/secondary key.  
+7. Run `./sign-mar` with primary/secondary key.  
 [sign-mar project](https://github.com/jondos/jondobrowser-misc/tree/master/sign-mar)  
 6. Run `./update_responses`.  
 7. Run `./create_release_links --from-version [new_version] --to-directory current --basedir /var/www/torupdates/htdocs/releases`
