@@ -42,6 +42,7 @@ Just copy this file into the root directory of this repository.
 # Usage  
 When a new version of JonDoBrowser is available, follow these steps to push them to update service.  
 1. (build server) Compile JonDoBrowser with [jondobrowser-build](https://github.com/jondos/jondobrowser-build).  
+(If you are already running a download server, you can skip to step 4).
 2. (download server) Clone **jondobrowser-torupdates** to `/var/www/`.  
 3. (download server) Rename directory. `mv jondobrowser-torupdates torupdates`.  
 4. (from build server to download server) Copy the directory that contains new version of JonDoBrowser packages (`/path/to/jondobrowser-build/alpha/unsigned/7.5a1/`) and paste it in `htdocs/jondobrowser/`.  
