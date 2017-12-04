@@ -41,16 +41,16 @@ Just copy this file into the root directory of this repository.
 
 # Usage  
 When a new version of JonDoBrowser is available, follow these steps to push them to update service.  
-1. (build server) Compile JonDoBrowser with [jondobrowser-build](https://github.com/jondos/jondobrowser-build).  
+1. (on build server) Compile JonDoBrowser with [jondobrowser-build](https://github.com/jondos/jondobrowser-build).  
 (If you are already running a download server, you can skip to step 4).
-2. (download server) Clone **jondobrowser-torupdates** to `/var/www/`.  
-3. (download server) Rename directory. `mv jondobrowser-torupdates torupdates`.  
+2. (on download server) Clone **jondobrowser-torupdates** to `/var/www/`.  
+3. (on download server) Rename directory. `mv jondobrowser-torupdates torupdates`.  
 4. (from build server to download server) Copy the directory that contains new version of JonDoBrowser packages (`/path/to/jondobrowser-build/alpha/unsigned/7.5a1/`) and paste it in `htdocs/jondobrowser/`.  
-5. (download server) Run `./gen_incrementals`.  
-6. (Mac server codesign and gpg sign) Run `./codesign-jondo` with optional parameter `--codesign-mac` for codesigning .dmg files.  
+5. (on download server) Run `./gen_incrementals`.  
+6. (on Mac codesign server) Run `./codesign-jondo` with optional parameter `--codesign-mac` for codesigning .dmg files.  
 [codesign-jondo project](https://github.com/jondos/jondobrowser-misc/tree/master/codesign-jondo)  
-7. (Ubuntu server for signing mar) Run `./sign-mar` with primary/secondary key.  
+7. (on Ubuntu mar-sign server) Run `./sign-mar` with primary/secondary key.  
 [sign-mar project](https://github.com/jondos/jondobrowser-misc/tree/master/sign-mar)  
-8. (download server) Update `/var/www/torupdates/htdocs/blog/RecommendedVersions` with the latest version.
-9. (download server) Run `./update_responses`.  
-10. (download server) Run `./create_release_links --from-version [new_version] --to-directory current --basedir /var/www/torupdates/htdocs/releases`
+8. (on download server) Update `/var/www/torupdates/htdocs/blog/RecommendedVersions` with the latest version.
+9. (on download server) Run `./update_responses`.  
+10. (on download server) Run `./create_release_links --from-version [new_version] --to-directory current --basedir /var/www/torupdates/htdocs/releases`
